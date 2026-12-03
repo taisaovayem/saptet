@@ -76,6 +76,11 @@ export const REPEAT_HOLYDAYS: HolyDay[] = [
         name: "Ngày văn hóa Việt Nam",
     },
     {
+        day: 18,
+        month: 11,
+        name: "Doomsday",
+    },
+    {
         day: 25,
         month: 11,
         name: "Giáng sinh",
